@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ramar Dispatch — Apps</title>
+  <style>
+    :root{ --line:#e5e7eb; --ink:#111827; --bg:#fafafa; --muted:#6b7280; --blue:#2563eb; }
+    html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Segoe UI,Roboto,Inter,Arial,sans-serif;}
+    .wrap{max-width:880px;margin:40px auto;padding:0 16px;text-align:center}
+    h1{font-size:26px;margin:0 0 8px}
+    p.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:1fr;gap:14px;margin-top:22px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;text-align:left}
+    .btn{display:inline-block;background:var(--blue);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+    .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Ramar Dispatch — Apps</h1>
+    <p class="muted">Choose an app below. These are the same files you'll host on GitHub Pages / Azure Static Web Apps and link from SharePoint.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="row">
+          <div>
+            <h3 style="margin:0 0 8px">Main Scheduler</h3>
+            <div class="muted">Full editor (add/edit loads, trucks, drivers) — your working v9 with logo + “Open Gantt‑Only View”.</div>
+          </div>
+          <a class="btn" href="Ramar_Dispatch_v3_9d_logo_button_safe.html">Open</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div>
+            <h3 style="margin:0 0 8px">Gantt‑Only (Read‑Only)</h3>
+            <div class="muted">Management view, pulls same saved schedule from the browser, includes a Print button.</div>
+          </div>
+          <a class="btn" href="Ramar_Gantt_Only_embedded.html">Open</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
